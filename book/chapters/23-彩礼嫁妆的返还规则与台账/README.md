@@ -1,7 +1,7 @@
 ---
 title: 第 23 章　彩礼与嫁妆：返还规则，以及一张必须建的台账
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/IIrhwozKQi18Wqk7SnAchd5yn1g"
+last_synced: "2026-08-14"
 ---
 
 ## 这笔钱一旦有争议，站在法庭两侧的是两个家庭

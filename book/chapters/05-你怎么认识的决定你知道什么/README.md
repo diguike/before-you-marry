@@ -1,7 +1,7 @@
 ---
 title: 第 5 章　渠道禀赋：你怎么认识的，决定了你天然知道什么
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/XzCcwUuvYi52W3kr7Noc7BwInHL"
+last_synced: "2026-08-14"
 ---
 
 ## 从哪一章开始补：取决于你怎么认识的

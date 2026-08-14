@@ -1,7 +1,7 @@
 ---
 title: 第 24 章　买房：首付、登记、贷款与父母出资的定性
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/DmXMwzrhaiT7QYk9LSRcI0zzn4d"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么这几个决定必须在钱转出去之前做完

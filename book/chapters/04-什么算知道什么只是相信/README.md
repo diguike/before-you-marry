@@ -1,7 +1,7 @@
 ---
 title: 第 4 章　三轨方法与证据标准：什么算知道，什么只是相信
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/LDS0w7Aq4isHyrkyYhWclkzAnnb"
+last_synced: "2026-08-14"
 ---
 
 ## 这一章交付两样东西：动作的分类规则和结论的强度标准

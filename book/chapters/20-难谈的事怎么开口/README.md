@@ -1,7 +1,7 @@
 ---
 title: 第 20 章　高难度谈话：先分清这次是要信息、要理解，还是要决定
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/QTlvwnynIiC2tAkpTTactd62n0g"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么谈话方法要单独占一章：前面所有核查的出口都在这里

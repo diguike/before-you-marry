@@ -1,7 +1,7 @@
 ---
 title: 第 14 章　暴力、成瘾与控制的早期信号，以及什么时候必须立刻停下
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/VdZfwH2OuiLKHXkXsxccTTbNnuc"
+last_synced: "2026-08-14"
 ---
 
 ## 如果你现在处在危险中：先看这三节，其余的以后再读

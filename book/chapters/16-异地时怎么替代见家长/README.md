@@ -1,7 +1,7 @@
 ---
 title: 第 16 章　见家长与亲友：异地时怎么替代传统核验
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/QunMwe4CEicHJvkqXblcB6f4nHc"
+last_synced: "2026-08-14"
 ---
 
 ## 见家长通常被安排在一年里信息量最低的那三天

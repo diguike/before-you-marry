@@ -1,7 +1,7 @@
 ---
 title: 第 1 章　熟人社会的核验功能消失了：为什么现在没人替你把关
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/QQQgwQMYoieCCdkngPQcWio0nvo"
+last_synced: "2026-08-14"
 ---
 
 ## 从一条算错的新闻开始：那「减少的 77 万对」是怎么来的

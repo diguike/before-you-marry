@@ -1,7 +1,7 @@
 ---
 title: 第 21 章　书面披露：把「没说」变成「隐瞒」
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/Tdtww8nX4iO4Quk7GwzcWnVUnFh"
+last_synced: "2026-08-14"
 ---
 
 ## 民间借贷、对外担保、代持：查不到的这三条，只剩一张纸可用

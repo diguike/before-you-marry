@@ -1,7 +1,7 @@
 ---
 title: 第 11 章　时间线一致性：用 AI 找出对方自述里的矛盾
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/VbarwZHRTiJzOfk7Ff5c3o17nde"
+last_synced: "2026-08-14"
 ---
 
 ## 一个人的自述里，能独立检验的只有内部一致性

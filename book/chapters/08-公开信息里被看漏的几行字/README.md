@@ -1,7 +1,7 @@
 ---
 title: 第 8 章　认缴、终本、出质：公开信息里被看漏的那几行字
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/Eyaewnkkui7gf2kA2NVcjstpnYg"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么查完四个执行库还不够：有一层负债只在企业侧留痕

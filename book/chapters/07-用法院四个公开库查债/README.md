@@ -1,7 +1,7 @@
 ---
 title: 第 7 章　查债第一步：法院公开的四个执行库
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/PqKywG6z7iAEg7kfG4IczENbnRg"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么婚前必须先查债

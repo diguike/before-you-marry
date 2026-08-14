@@ -1,7 +1,7 @@
 ---
 title: 第 9 章　手里有姓名、身份证号还是手机号：各能查到什么
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/CoIUwwqRLi4QkHkEq4Hc8aQenFf"
+last_synced: "2026-08-14"
 ---
 
 ## 手里多一个号码，不会多一份查询资格

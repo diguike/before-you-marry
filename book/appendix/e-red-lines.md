@@ -1,7 +1,7 @@
 ---
 title: 附录 E　红线与三重代价
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/Nt5CwFf07iHBrPkpyvBcgOfwnBh"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么用「对你不利」的口径写

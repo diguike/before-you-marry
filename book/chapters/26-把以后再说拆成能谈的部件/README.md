@@ -1,7 +1,7 @@
 ---
 title: 第 26 章　异地与定居：把「以后再说」拆成六个可谈判的部件
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/Tw0vwxBUuiRr1ZkOBxLchl1AnKe"
+last_synced: "2026-08-14"
 ---
 
 ## 推迟定居的决定，代价每年都在上升

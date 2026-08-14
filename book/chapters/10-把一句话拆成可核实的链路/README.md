@@ -1,7 +1,7 @@
 ---
 title: 第 10 章　交叉验证：把一句话拆成一条可执行的核实链路
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/EiEnw7zi2i9mIYk2n6IcS92ZngB"
+last_synced: "2026-08-14"
 ---
 
 ## 核实的起点是对方说过的某一句话

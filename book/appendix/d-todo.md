@@ -1,7 +1,7 @@
 ---
 title: 附录 D　全书 to-do 总表
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/PuQ1w0NG0iTUk0kHWukcTxzJnIe"
+last_synced: "2026-08-14"
 ---
 
 ## 怎么用这张表

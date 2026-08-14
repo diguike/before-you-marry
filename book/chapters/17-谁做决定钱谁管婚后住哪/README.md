@@ -1,7 +1,7 @@
 ---
 title: 第 17 章　父母的干预与边界：谁做决定、钱谁管、婚后住哪
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/RATTwuBpTim0z0kFWO2cnbnpnfz"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么这一章排在价值观对齐之前

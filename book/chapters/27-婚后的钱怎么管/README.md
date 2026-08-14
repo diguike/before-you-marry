@@ -1,7 +1,7 @@
 ---
 title: 第 27 章　婚后的钱怎么管：账户结构与大额支出决策
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/Fh7twrY0CiBuEZkZKeCcYStvngd"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么账户安排要在婚前谈完：它决定前面四章能不能落地

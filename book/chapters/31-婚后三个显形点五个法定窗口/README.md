@@ -1,7 +1,7 @@
 ---
 title: 第 31 章　婚后验证与早期止损：三个显形点，五个法定窗口
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/HYa9wmJVrib67UkSz9hcSSv3nLh"
+last_synced: "2026-08-14"
 ---
 
 ## 婚前拿到的是截面，婚后拿到的是过程

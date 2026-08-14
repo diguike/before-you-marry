@@ -1,7 +1,7 @@
 ---
 title: 前言
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/KXb9wu8mTifiebkeWAKcsM7JnLh"
+last_synced: "2026-08-14"
 ---
 
 ## 父母那代人的经验，在这件事上已经不能用了

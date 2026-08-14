@@ -1,7 +1,7 @@
 ---
 title: 第 32 章　红旗矩阵与反向尽调：怎么汇总，以及对方该核实你什么
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/V7uJwm16si6Pcak8DGXcM9O1nKf"
+last_synced: "2026-08-14"
 ---
 
 ## 这一章不给「该不该结婚」的答案，它给的是你现在的位置

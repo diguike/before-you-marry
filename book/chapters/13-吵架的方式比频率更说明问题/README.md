@@ -1,7 +1,7 @@
 ---
 title: 第 13 章　冲突模式：吵架的方式比吵架的频率更能说明问题
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/OBSmwMPcriCqIuk0usecNPaGnSb"
+last_synced: "2026-08-14"
 ---
 
 ## 从这一章开始，结论不再有可回头核对的落点

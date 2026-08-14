@@ -1,7 +1,7 @@
 ---
 title: 第 3 章　风险总账：59 条风险按后果与可修复性排序
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/EXvpw2I2Ki9uVGktdy3cQDRNntf"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么要先排序：核查时间会被最容易查的那件事吃光

@@ -1,7 +1,7 @@
 ---
 title: 第 25 章　婚前财产怎么固定：混同、举证，以及股权激励的归属
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/QrUiwLlyWiEMIskcUWuc8aWSn7d"
+last_synced: "2026-08-14"
 ---
 
 ## 法律已经写明婚前财产不转化，你会输的地方在举证

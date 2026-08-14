@@ -1,7 +1,7 @@
 ---
 title: 第 15 章　对方的父母与家庭结构：把「他家挺好的」拆成具体问题
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/YYBEwk7oTiTvP2kYkWJcgKPEn9b"
+last_synced: "2026-08-14"
 ---
 
 ## 结婚合并的是两个家庭的现金流，而你只见过对方父母一次

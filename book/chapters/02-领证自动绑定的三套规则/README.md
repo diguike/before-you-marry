@@ -1,7 +1,7 @@
 ---
 title: 第 2 章　领证绑定了什么：三套默认规则，以及为什么事后救不回来
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/NtynwyQ3wieIhHkcghNcdG0jnTS"
+last_synced: "2026-08-14"
 ---
 
 ## 领证签的是一份你没读过的协议

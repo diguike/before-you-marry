@@ -1,7 +1,7 @@
 ---
 title: 第 33 章　残余风险：哪些降不到零，以及正确的态度是什么
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/SsW5wHFgSiaZbXkRZefcaWYanJg"
+last_synced: "2026-08-14"
 ---
 
 ## 三轨做完之后你到达了哪里：一个具体得多的位置

@@ -1,7 +1,7 @@
 ---
 title: 第 19 章　婚检：唯一有法律救济的那一格，以及它查不到什么
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/DmrLw7lUriKUExknxntc3jYAnhf"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么健康是唯一一格「事前没查、事后还有救济」

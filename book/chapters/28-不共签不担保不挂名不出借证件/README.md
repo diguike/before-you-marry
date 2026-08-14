@@ -1,7 +1,7 @@
 ---
 title: 第 28 章　不扩大自己的责任：共签、担保、挂名与出借证件
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/QosxwIk8WiGJWmk34kRcmQElnjc"
+last_synced: "2026-08-14"
 ---
 
 ## 婚姻不会自动把对方的债变成你的：扩大责任的门是你自己开的

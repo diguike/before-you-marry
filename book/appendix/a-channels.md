@@ -1,7 +1,7 @@
 ---
 title: 附录 A　合法渠道卡片
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/S9eQwVwxyiJ4ttkVOP7cY122nyh"
+last_synced: "2026-08-14"
 ---
 
 ## 怎么用这份附录

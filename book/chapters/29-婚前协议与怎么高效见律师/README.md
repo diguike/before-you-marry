@@ -1,7 +1,7 @@
 ---
 title: 第 29 章　婚前协议能约定什么，以及怎么高效地见律师
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/ItqNwMlNxiKApokzC7dcSEC5noh"
+last_synced: "2026-08-14"
 ---
 
 ## 不签协议，你们已经选了一套规则

@@ -1,7 +1,7 @@
 ---
 title: 第 6 章　平台认证为什么不算数：陌生人市场里的信息失真
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/MdgPwS5PJijrWVkJo1Zc4L6onNc"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么「平台认证过」这四个字帮不了你

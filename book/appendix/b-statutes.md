@@ -1,7 +1,7 @@
 ---
 title: 附录 B　法条索引
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/RuRlwY9e0ijLDQktXtrcJB82nie"
+last_synced: "2026-08-14"
 ---
 
 ## 怎么用

@@ -1,7 +1,7 @@
 ---
 title: 第 18 章　对等出示：九项材料怎么各查各的再交换
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/EsP9waHC2iF7HcksQ2KcsAldnyf"
+last_synced: "2026-08-14"
 ---
 
 ## 为什么只剩下这一条路：六类信息制度上全部只对本人开放

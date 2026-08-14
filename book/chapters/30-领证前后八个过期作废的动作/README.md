@@ -1,7 +1,7 @@
 ---
 title: 第 30 章　领证当周与之后 30 天：八个过期作废的动作
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/W5uFw5UcfikKmuksCtvcbi0hn1e"
+last_synced: "2026-08-14"
 ---
 
 ## 领证前后不是同一件事：同一个动作的法律含义在那天变了

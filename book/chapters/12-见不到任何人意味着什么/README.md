@@ -1,7 +1,7 @@
 ---
 title: 第 12 章　社会关系可达性：见不到任何人意味着什么
-feishu_url: ""
-last_synced: ""
+feishu_url: "https://fivwvysqdz.feishu.cn/wiki/JHIDwqNTVi1iSnkOKbRcA72fn20"
+last_synced: "2026-08-14"
 ---
 
 ## 剩下那几格没有数据库覆盖，只能靠人补
