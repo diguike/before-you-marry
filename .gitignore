@@ -217,3 +217,7 @@ examples/*/*.sqlite*
 **/examples/**/data/*.sqlite*
 # 内部核对脚本，不开源
 tools/
+
+# 逐章改造 brief 与大白话词表，作者内部
+CHAPTER-REVISION-BRIEF.md
+PLAIN-LANGUAGE-WORDLIST.md
