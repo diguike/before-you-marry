@@ -38,10 +38,10 @@ ln -s /path/to/before-you-marry/skills/<name> ~/.claude/skills/<name>
 | `check-scope` | 输入「怎么认识的 + 手里有哪几项信息」，输出本周能跑的查询清单、每条的合法性判定、每条结论强度的上限 | 第 5、9 章 / `what-you-can-check.md`、`channel-endowment-router.md` | 规划 |
 | `consistency-review` | 脱敏后做时间线一致性检查，四类不自洽排序，三档分流，落到「值得问的那一句话」 | 第 10、11 章 / `timeline-log.md`、`verification-chain-designer.md` | 规划，提示词已就绪 |
 | `risk-ledger` | 59 条风险按实际处境筛选排序，输出这周该做的那几条 | 第 3 章 / `risk-ledger.md` | 规划 |
-| `exposure-control` | 敞口控制清单陪跑，重点是「已经做了怎么办」那一栏 | 第 28 章 / `exposure-control-checklist.md` | 规划 |
+| `exposure-control` | 风险隔离清单陪跑，重点是「已经做了怎么办」那一栏 | 第 28 章 / `exposure-control-checklist.md` | 规划 |
 | `registration-window` | 按领证日倒推 T−7 到 T+30 的日程，标出哪些过期彻底作废、哪些只是成本剧增 | 第 30 章 / `registration-window-checklist.md` | 规划 |
 
-前三个是同一条流水线（起点分诊 → 公开库核查 → 自述一致性），产物统一汇进 `risk-ledger`，查不到与谈不拢的都收敛到 `exposure-control`——和书里「回流轨道二」是同一个结构。
+前三个是同一条流水线（起点分诊 → 公开库核查 → 自述一致性），产物统一汇进 `risk-ledger`，查不到与谈不拢的都转到 `exposure-control`——和书里「回到“自己防”」是同一个结构。
 
 ## 已经能用的：时间线一致性提示词
 

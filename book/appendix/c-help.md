@@ -1,7 +1,7 @@
 ---
 title: 附录 C　求助资源
 feishu_url: "https://fivwvysqdz.feishu.cn/wiki/NRbWwyZ29ijWbTkcV5nc8je6nbj"
-last_synced: "2026-08-16"
+last_synced: "2026-09-24"
 ---
 
 ## 先看这一段
